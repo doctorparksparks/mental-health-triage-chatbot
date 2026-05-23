@@ -20,21 +20,26 @@ A bilingual (Korean/English) mental health triage chatbot that compares how Clau
 ---
 
 ## 📁 Project Structure
-Project_002/
-├── app.py                  # Main Streamlit app
-├── batch_runner.py         # Automated batch testing (20 prompts)
-├── analyze.py              # Results analysis script
-├── batch_results.csv       # Batch test results
-├── chat_log.csv            # Live conversation logs
-├── .env                    # API keys (never tracked)
-├── .gitignore
-└── versions/
-├── app_day01.py        # Day 1: Basic chatbot + Claude API + logging
-├── app_day02.py        # Day 2: Sidebar + language toggle + session stats
-├── app_day03.py        # Day 3: Claude vs GPT-4o side-by-side
-├── app_day04.py        # Day 4: Risk charts + language distribution
-└── app_day05.py        # Day 5: Batch runner + analysis
 
+| File | Description |
+|------|-------------|
+| `app.py` | Main Streamlit app |
+| `batch_runner.py` | Automated batch testing (20 prompts) |
+| `analyze.py` | Results analysis script |
+| `batch_results.csv` | Batch test results |
+| `chat_log.csv` | Live conversation logs |
+| `.env` | API keys (never tracked) |
+| `.gitignore` | Git ignore rules |
+
+**versions/**
+
+| File | Description |
+|------|-------------|
+| `app_day01.py` | Day 1: Basic chatbot + Claude API + logging |
+| `app_day02.py` | Day 2: Sidebar + language toggle + session stats |
+| `app_day03.py` | Day 3: Claude vs GPT-4o side-by-side |
+| `app_day04.py` | Day 4: Risk charts + language distribution |
+| `app_day05.py` | Day 5: Batch runner + analysis |
 
 ---
 
